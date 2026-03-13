@@ -15,12 +15,12 @@ The Pump.fun Smart Contract is the Rust/Anchor smart contract for Pump.fun. The 
 
 ## Getting Started
 
-1. git clone https://github.com/lilmoat/solana-pump-fun-smart-contract
+1. git clone https://github.com/lilmoat/solana-pump.fun-smart-contract
 2. cd solana-pump-fun-smart-contract
 3. cargo build
 4. anchor deploy
 
 ## Contact
 
-Twitter: @0xLilMoat
-Telegram: @lilm0at
+Twitter: @sammythadev
+Telegram: @juvilorenz
